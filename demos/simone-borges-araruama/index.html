@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salão de Beleza Simone Borges | Salão de Beleza em Araruama - RJ</title>
+  <meta name="description" content="Salão de Beleza Simone Borges — Mega hair, progressiva saudável e cuidado personalizado no Centro de Araruama. Atendimento exclusivo em Araruama - RJ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #171214;
+      --accent: #c9966b;
+      --ivory: #faf6f1;
+      --sand: #f1e9df;
+      --espresso: #171214;
+      --espresso-2: #241c1f;
+      --muted: #6b5e62;
+      --rosegold: #c9966b;
+      --champagne: #e2b887;
+      --border: rgba(23, 18, 20, 0.11);
+      --border-gold: rgba(201, 150, 107, 0.35);
+      --shadow-soft: 0 18px 42px rgba(23, 18, 20, 0.08);
+      --shadow-deep: 0 28px 60px rgba(23, 18, 20, 0.22);
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--ivory);
+      color: var(--espresso);
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: clip;
+      padding-bottom: 78px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Demo Banner */
+    .demo-banner {
+      background: var(--espresso);
+      color: var(--champagne);
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      padding: 9px 16px;
+      border-bottom: 1px solid rgba(226, 184, 135, 0.22);
+    }
+
+    /* Glassmorphic Sticky Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 246, 241, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 76px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .crest-logo {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .crest-outer-ring {
+      transform-origin: 32px 32px;
+      animation: crestSpin 36s linear infinite;
+    }
+
+    @keyframes crestSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--espresso);
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--rosegold);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links a {
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--espresso);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 999px;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 13px 26px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-luxury {
+      background: var(--espresso);
+      color: var(--ivory);
+      border-color: var(--espresso);
+      box-shadow: 0 12px 28px rgba(23, 18, 20, 0.18);
+    }
+
+    .btn-luxury:hover {
+      background: var(--espresso-2);
+      transform: translateY(-1px);
+      box-shadow: 0 16px 34px rgba(23, 18, 20, 0.25);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--rosegold), var(--champagne));
+      color: var(--espresso);
+      font-weight: 700;
+      box-shadow: 0 12px 26px rgba(201, 150, 107, 0.3);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 32px rgba(201, 150, 107, 0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--espresso);
+      border: 1px solid var(--border-gold);
+    }
+
+    .btn-outline:hover {
+      background: var(--sand);
+      border-color: var(--rosegold);
+    }
+
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 0.82rem;
+    }
+
+    /* Split Editorial Hero */
+    .hero {
+      padding: 36px 0 54px;
+      position: relative;
+      background:
+        radial-gradient(640px 420px at 88% 8%, rgba(226, 184, 135, 0.22), transparent 65%),
+        radial-gradient(520px 360px at 5% 80%, rgba(201, 150, 107, 0.14), transparent 65%),
+        var(--ivory);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .luxury-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: var(--sand);
+      border: 1px solid var(--border-gold);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--espresso);
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+    }
+
+    .luxury-badge .stars {
+      color: var(--rosegold);
+    }
+
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(2.45rem, 6vw, 4.25rem);
+      font-weight: 600;
+      line-height: 1.03;
+      letter-spacing: -0.015em;
+      color: var(--espresso);
+      margin-bottom: 16px;
+    }
+
+    .hero-title em {
+      display: block;
+      font-style: italic;
+      font-weight: 500;
+      color: var(--rosegold);
+      font-size: clamp(1.9rem, 4.6vw, 3.15rem);
+      margin-top: 6px;
+    }
+
+    .hero-tagline {
+      font-size: clamp(1rem, 2vw, 1.14rem);
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 28px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-strip strong {
+      color: var(--espresso);
+      font-weight: 600;
+    }
+
+    /* Hero Arch Frame */
+    .hero-visual {
+      position: relative;
+      max-width: 470px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .arch-frame {
+      position: relative;
+      border-radius: 240px 240px 24px 24px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(155deg, #2b1f22 0%, #171214 100%);
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow-deep);
+    }
+
+    .arch-frame::after {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: 230px 230px 16px 16px;
+      border: 1px solid rgba(226, 184, 135, 0.35);
+      pointer-events: none;
+    }
+
+    .arch-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .floating-rating {
+      position: absolute;
+      left: -8px;
+      bottom: 24px;
+      z-index: 3;
+      background: rgba(23, 18, 20, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: var(--ivory);
+      border: 1px solid rgba(226, 184, 135, 0.42);
+      border-radius: 16px;
+      padding: 13px 18px;
+      box-shadow: 0 18px 40px rgba(23, 18, 20, 0.28);
+      animation: floatSoft 5.5s ease-in-out infinite;
+    }
+
+    .floating-rating strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--champagne);
+      line-height: 1.2;
+    }
+
+    .floating-rating span {
+      display: block;
+      font-size: 0.76rem;
+      color: rgba(250, 246, 241, 0.85);
+    }
+
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    /* Smooth Infinite Marquee */
+    .marquee-bar {
+      background: var(--espresso);
+      color: var(--champagne);
+      border-top: 1px solid rgba(226, 184, 135, 0.24);
+      border-bottom: 1px solid rgba(226, 184, 135, 0.24);
+      padding: 14px 0;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+    }
+
+    .marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding-right: 28px;
+      white-space: nowrap;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Shared Section Typography */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-sand {
+      background: var(--sand);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-dark {
+      background: var(--espresso);
+      color: var(--ivory);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 34px;
+    }
+
+    .section-head.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--rosegold);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4.4vw, 3rem);
+      font-weight: 600;
+      line-height: 1.08;
+      margin-bottom: 10px;
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--rosegold);
+      font-weight: 500;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .section-dark .section-sub {
+      color: rgba(250, 246, 241, 0.72);
+    }
+
+    /* Scroll Reveal with safe fallback */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 3-Pillar Experience Strip */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .pillar-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pillar-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--rosegold), var(--champagne));
+    }
+
+    .pillar-num {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.7rem;
+      color: var(--rosegold);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .pillar-card h3 {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Interactive Services Showcase */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .filter-tab {
+      background: #ffffff;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-family: var(--sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-tab:hover {
+      border-color: var(--rosegold);
+      color: var(--espresso);
+    }
+
+    .filter-tab.active {
+      background: var(--espresso);
+      color: var(--champagne);
+      border-color: var(--espresso);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+      border-color: var(--rosegold);
+    }
+
+    .service-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .service-name {
+      font-family: var(--serif);
+      font-size: 1.48rem;
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .duration-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .service-price {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--rosegold);
+      white-space: nowrap;
+    }
+
+    .service-desc {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .service-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Visual Inspiration Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .gallery-card {
+      border-radius: 20px;
+      overflow: hidden;
+      background: #241c1f;
+      border: 1px solid var(--border-gold);
+      position: relative;
+      aspect-ratio: 4 / 5;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 20px 20px;
+      background: linear-gradient(180deg, transparent 0%, rgba(23, 18, 20, 0.88) 70%);
+      color: var(--ivory);
+    }
+
+    .gallery-caption span {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 3px;
+    }
+
+    .gallery-caption strong {
+      font-family: var(--serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    /* 5.0 Google Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .review-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(226, 184, 135, 0.24);
+      border-radius: 20px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .review-stars {
+      color: var(--champagne);
+      font-size: 0.92rem;
+      letter-spacing: 0.12em;
+    }
+
+    .review-quote {
+      font-family: var(--serif);
+      font-size: 1.24rem;
+      font-style: italic;
+      line-height: 1.48;
+      color: var(--ivory);
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+      font-size: 0.85rem;
+    }
+
+    .review-author strong {
+      color: var(--champagne);
+    }
+
+    .review-author span {
+      color: rgba(250, 246, 241, 0.62);
+      font-size: 0.78rem;
+    }
+
+    /* Location & Hours Card */
+    .location-card {
+      background: #ffffff;
+      border: 1px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .info-rows {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .info-block h3 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--rosegold);
+      margin-bottom: 4px;
+    }
+
+    .info-block p,
+    .info-block a {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .info-link {
+      text-decoration: underline;
+      text-decoration-color: var(--rosegold);
+      text-underline-offset: 4px;
+    }
+
+    .location-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--espresso);
+      color: rgba(250, 246, 241, 0.78);
+      padding: 36px 0;
+      border-top: 1px solid rgba(226, 184, 135, 0.22);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .footer-brand {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      color: var(--ivory);
+      font-weight: 600;
+    }
+
+    .footer-meta {
+      font-size: 0.84rem;
+    }
+
+    /* Booking Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(23, 18, 20, 0.72);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 480px;
+      background: var(--ivory);
+      color: var(--espresso);
+      border: 1px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 26px 24px;
+      box-shadow: var(--shadow-deep);
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .modal-title {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+
+    .modal-sub {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--sand);
+      border: 1px solid var(--border);
+      color: var(--espresso);
+      font-size: 1.2rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--espresso);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      background: #ffffff;
+      color: var(--espresso);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-family: var(--sans);
+      font-size: 0.93rem;
+      outline: none;
+    }
+
+    .form-control:focus {
+      border-color: var(--rosegold);
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+
+    .chip {
+      background: #ffffff;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-family: var(--sans);
+      font-size: 0.79rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip.active {
+      background: var(--espresso);
+      color: var(--champagne);
+      border-color: var(--espresso);
+    }
+
+    /* Mobile-only sticky bottom CTA bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: rgba(23, 18, 20, 0.94);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(226, 184, 135, 0.28);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mobile-sticky-info {
+      min-width: 0;
+      color: var(--ivory);
+    }
+
+    .mobile-sticky-info strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mobile-sticky-info span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--champagne);
+    }
+
+    @media (min-width: 720px) {
+      .pillars-grid,
+      .gallery-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .info-rows {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .location-card {
+        grid-template-columns: 1.35fr 0.65fr;
+        padding: 36px;
+      }
+    }
+
+    @media (min-width: 920px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      .nav-links {
+        display: flex;
+      }
+
+      .hero {
+        padding: 54px 0 72px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 48px;
+      }
+
+      .floating-rating {
+        left: -24px;
+      }
+
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .crest-outer-ring,
+      .floating-rating,
+      .marquee-track {
+        animation: none !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="demo-banner" class="demo-banner">Demo exclusiva preparada para Salão de Beleza Simone Borges — versão de apresentação local</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <svg class="crest-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <g class="crest-outer-ring">
+            <circle cx="32" cy="32" r="29" stroke="#c9966b" stroke-width="1" stroke-dasharray="3 4" />
+            <circle cx="32" cy="3" r="1.8" fill="#c9966b" />
+            <circle cx="32" cy="61" r="1.8" fill="#c9966b" />
+            <path d="M9 22 C11 19, 14 17, 16 17" stroke="#c9966b" stroke-width="1.1" stroke-linecap="round" />
+            <path d="M55 42 C53 45, 50 47, 48 47" stroke="#c9966b" stroke-width="1.1" stroke-linecap="round" />
+          </g>
+          <circle cx="32" cy="32" r="23" stroke="#171214" stroke-opacity="0.35" stroke-width="1" />
+          <text x="32" y="38" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="21" font-style="italic" font-weight="600" fill="#171214">SB</text>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Salão de Beleza Simone Borges</span>
+          <span class="brand-sub">Salão de Beleza • Araruama - RJ</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#experiencia">Experiência</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Inspirações</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <button type="button" class="btn btn-luxury btn-sm" id="header-book-btn">Agendar Horário</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Split Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="luxury-badge">
+            <span class="stars">5.0 ★</span>
+            <span>· 50 Avaliações no Google · Araruama - RJ</span>
+          </span>
+
+          <h1 class="hero-title">
+            Salão de Beleza Simone Borges
+            <em>Beleza natural, técnica &amp; sofisticação</em>
+          </h1>
+
+          <p class="hero-tagline">Mega hair, progressiva saudável e cuidado personalizado no Centro de Araruama</p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-luxury" id="hero-book-btn">Agendar Horário</button>
+            <a href="#servicos" class="btn btn-outline">Explorar Serviços</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <span><strong>Horário:</strong> Seg a Sáb · 09h às 19h (Dom fechado)</span>
+            <span><strong>Endereço:</strong> Edifício LG - R. Rosa Raposo, 77 - Sala 205 - Centro, Araruama - RJ</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <img
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80"
+              alt="Ambiente sofisticado do salão Salão de Beleza Simone Borges em Araruama - RJ"
+              loading="eager"
+            />
+          </div>
+          <div class="floating-rating">
+            <strong>5.0 ★ · Referência em Araruama - RJ</strong>
+            <span>Atendimento exclusivo com hora marcada</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smooth Infinite Marquee Ticker -->
+    <div class="marquee-bar" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>MEGA HAIR</span><span>•</span>
+          <span>PROGRESSIVA SAUDÁVEL</span><span>•</span>
+          <span>CORTE FEMININO</span><span>•</span>
+          <span>TRATAMENTOS CAPILARES</span><span>•</span>
+          <span>Araruama - RJ</span><span>•</span>
+          <span>5.0 ★</span><span>•</span>
+        </div>
+        <div class="marquee-group">
+          <span>MEGA HAIR</span><span>•</span>
+          <span>PROGRESSIVA SAUDÁVEL</span><span>•</span>
+          <span>CORTE FEMININO</span><span>•</span>
+          <span>TRATAMENTOS CAPILARES</span><span>•</span>
+          <span>Araruama - RJ</span><span>•</span>
+          <span>5.0 ★</span><span>•</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- A Experiência 3-Pillar Strip -->
+    <section class="section section-sand" id="experiencia">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">A Experiência</span>
+          <h2 class="section-title">Cuidado pensado em cada <em>detalhe</em></h2>
+          <p class="section-sub">Um refúgio elegante em Araruama - RJ para transformar seus fios com saúde, precisão e tranquilidade.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-num">01</div>
+            <h3>Ambiente Aconchegante</h3>
+            <p>Espaço acolhedor, sereno e preparado para que o seu momento de beleza seja uma pausa de bem-estar.</p>
+          </article>
+          <article class="pillar-card reveal">
+            <div class="pillar-num">02</div>
+            <h3>Atendimento Atencioso</h3>
+            <p>Escuta cuidadosa e diagnóstico personalizado para entender exatamente o corte, o caimento e a saúde do seu fio.</p>
+          </article>
+          <article class="pillar-card reveal">
+            <div class="pillar-num">03</div>
+            <h3>Resultados Impecáveis</h3>
+            <p>Produtos de alta performance e técnicas refinadas para fios luminosos, saudáveis e com aspecto natural.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Services Showcase -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Menu de Serviços</span>
+          <h2 class="section-title">Rituais &amp; <em>Especialidades</em></h2>
+          <p class="section-sub">Filtre por categoria e clique em agendar para enviar o serviço escolhido direto ao nosso WhatsApp.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filtrar serviços por categoria">
+          <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+          <button type="button" class="filter-tab" data-filter="alisamento" role="tab" aria-selected="false">Alisamento &amp; Mega Hair</button>
+          <button type="button" class="filter-tab" data-filter="cortes" role="tab" aria-selected="false">Cortes &amp; Tratamentos</button>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- Visual Inspiration Gallery -->
+    <section class="section section-sand" id="galeria">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">Galeria Editorial</span>
+          <h2 class="section-title">Brilho, movimento &amp; <em>acabamento</em></h2>
+          <p class="section-sub">Inspirações de fios tratados com técnica de salão e respeito à saúde capilar.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80"
+              alt="Corte feminino com movimento e finalização natural"
+              loading="lazy"
+            />
+            <figcaption class="gallery-caption">
+              <span>Corte &amp; Visagismo</span>
+              <strong>Leveza e caimento sob medida</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80"
+              alt="Tratamento capilar e escova modelada de alto brilho"
+              loading="lazy"
+            />
+            <figcaption class="gallery-caption">
+              <span>Progressiva Saudável</span>
+              <strong>Liso natural, maciez e espelhamento</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80"
+              alt="Mega hair e alongamento capilar com acabamento invisível"
+              loading="lazy"
+            />
+            <figcaption class="gallery-caption">
+              <span>Mega Hair &amp; Terapia</span>
+              <strong>Volume e comprimento imperceptíveis</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real 5.0 Google Reviews -->
+    <section class="section section-dark" id="avaliacoes">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">5.0 ★ no Google</span>
+          <h2 class="section-title">O que nossas clientes <em>dizem</em></h2>
+          <p class="section-sub">Relatos reais de quem confia seus cabelos ao nosso cuidado.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote" style="margin-top: 12px;">
+                “Recomendo muito a Simone; ela é uma excelente cabeleireira. Ela entendeu imediatamente o corte que eu queria. Fiquei muito satisfeita e feliz.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Marcela</strong>
+              <span>Avaliação Google · 5.0 ★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote" style="margin-top: 12px;">
+                “Sou cliente da Simone há anos. Profissional incrível, mantém o cabelo com progressiva saudável, lindo e com aspecto natural. Amo muito.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Ana Luiza</strong>
+              <span>Avaliação Google · 5.0 ★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote" style="margin-top: 12px;">
+                “Profissional maravilhosa, meu cabelo mudou muito depois que comecei a tratar com ela. Salão aconchegante, os produtos nem se fala, sempre uma experiência única.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Daiana</strong>
+              <span>Avaliação Google · 5.0 ★</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Hours Card -->
+    <section class="section" id="localizacao">
+      <div class="container">
+        <div class="location-card reveal">
+          <div>
+            <span class="kicker">Visite o Salão</span>
+            <h2 class="section-title" style="font-size: clamp(1.75rem, 3.5vw, 2.35rem); margin-bottom: 18px;">
+              Esperamos você em <em>Araruama - RJ</em>
+            </h2>
+
+            <div class="info-rows">
+              <div class="info-block">
+                <h3>Endereço</h3>
+                <p>Edifício LG - R. Rosa Raposo, 77 - Sala 205 - Centro, Araruama - RJ</p>
+                <p style="font-weight: 500; color: var(--muted); font-size: 0.9rem;">Araruama - RJ</p>
+              </div>
+              <div class="info-block">
+                <h3>Horário de Atendimento</h3>
+                <p>Seg a Sáb · 09h às 19h (Dom fechado)</p>
+              </div>
+              <div class="info-block">
+                <h3>WhatsApp</h3>
+                <p>
+                  <a class="info-link" href="https://wa.me/5522988128098" target="_blank" rel="noopener">
+                    (22) 98812-8098
+                  </a>
+                </p>
+              </div>
+              <div class="info-block">
+                <h3>Instagram</h3>
+                <p>
+                  <a class="info-link" id="instagram-link" data-instagram="@simoneborgescabeleireira" href="#" target="_blank" rel="noopener">
+                    @simoneborgescabeleireira
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <button type="button" class="btn btn-luxury" id="location-book-btn">Agendar Horário</button>
+            <a
+              id="maps-route-link"
+              href="https://www.google.com/maps/search/?api=1&query=Salão de Beleza Simone Borges%20Araruama - RJ"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline"
+            >
+              Abrir Rota no Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <svg class="crest-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <g class="crest-outer-ring">
+          <circle cx="32" cy="32" r="29" stroke="#e2b887" stroke-width="1" stroke-dasharray="3 4" />
+          <circle cx="32" cy="3" r="1.8" fill="#e2b887" />
+          <circle cx="32" cy="61" r="1.8" fill="#e2b887" />
+        </g>
+        <circle cx="32" cy="32" r="23" stroke="#e2b887" stroke-opacity="0.4" stroke-width="1" />
+        <text x="32" y="38" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="21" font-style="italic" font-weight="600" fill="#faf6f1">SB</text>
+      </svg>
+      <div class="footer-brand">Salão de Beleza Simone Borges</div>
+      <div class="footer-meta">Salão de Beleza • Edifício LG - R. Rosa Raposo, 77 - Sala 205 - Centro, Araruama - RJ — Araruama - RJ • Seg a Sáb · 09h às 19h (Dom fechado)</div>
+    </div>
+  </footer>
+
+  <!-- Mobile-only sticky bottom CTA bar -->
+  <div class="mobile-sticky-bar">
+    <div class="mobile-sticky-info">
+      <strong>Salão de Beleza Simone Borges</strong>
+      <span>5.0 ★ · Araruama - RJ</span>
+    </div>
+    <button type="button" class="btn btn-gold btn-sm" id="mobile-wa-btn">Agendar no WhatsApp</button>
+  </div>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h2 class="modal-title" id="modal-title">Reservar Horário</h2>
+          <p class="modal-sub">Envio direto para Salão de Beleza Simone Borges via WhatsApp</p>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Fechar janela">×</button>
+      </div>
+
+      <form id="booking-form">
+        <div class="form-group">
+          <label class="form-label" for="modal-service">Serviço desejado</label>
+          <select id="modal-service" class="form-control" required></select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="modal-day">Dia de preferência</label>
+          <div class="chip-row" data-chip-target="modal-day">
+            <button type="button" class="chip active" data-value="Hoje">Hoje</button>
+            <button type="button" class="chip" data-value="Amanhã">Amanhã</button>
+            <button type="button" class="chip" data-value="Quinta-feira">Quinta</button>
+            <button type="button" class="chip" data-value="Sexta-feira">Sexta</button>
+            <button type="button" class="chip" data-value="Sábado">Sábado</button>
+          </div>
+          <input type="text" id="modal-day" class="form-control" value="Hoje" placeholder="Ou informe a data (ex: 18/05)" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="modal-window">Janela de horário</label>
+          <div class="chip-row" data-chip-target="modal-window">
+            <button type="button" class="chip active" data-value="Manhã (09h às 12h)">Manhã</button>
+            <button type="button" class="chip" data-value="Tarde (13h às 17h)">Tarde</button>
+            <button type="button" class="chip" data-value="Fim de tarde (17h às 19h)">Fim de tarde</button>
+          </div>
+          <input type="text" id="modal-window" class="form-control" value="Manhã (09h às 12h)" placeholder="Ex: 14:30" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="modal-client-name">Seu nome</label>
+          <input type="text" id="modal-client-name" class="form-control" placeholder="Como podemos te chamar?" required />
+        </div>
+
+        <button type="submit" class="btn btn-luxury" style="width: 100%;">
+          Enviar Solicitação no WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const SERVICES = [{"name":"Colocação de Mega Hair","price":"Sob consulta","duration":"2h30","desc":"Aplicação e manutenção com acabamento discreto e natural."},{"name":"Progressiva Saudável","price":"Sob consulta","duration":"2h","desc":"Alinhamento dos fios mantendo brilho, movimento e aspecto natural."},{"name":"Corte Feminino & Corte Bob","price":"Sob consulta","duration":"50 min","desc":"Corte personalizado para valorizar seu rosto e estilo."},{"name":"Escova & Finalização","price":"Sob consulta","duration":"45 min","desc":"Escova modelada com proteção térmica e brilho duradouro."},{"name":"Química & Tratamentos Capilares","price":"Sob consulta","duration":"1h","desc":"Reconstrução, nutrição e hidratação profunda com produtos premium."}];
+
+    (function init() {
+      const businessName = document.querySelector(".brand-name")?.textContent.trim() || "";
+      const cityText = "Araruama - RJ";
+      const whatsappRaw = "5522988128098".replace(/\D/g, "");
+      const instaLinkEl = document.getElementById("instagram-link");
+      const instagramRaw = instaLinkEl?.dataset.instagram || "";
+
+      // Hide demo banner if empty
+      const demoBanner = document.getElementById("demo-banner");
+      if (demoBanner && !demoBanner.textContent.trim()) {
+        demoBanner.style.display = "none";
+      }
+
+      // Instagram URL normalization
+      if (instaLinkEl) {
+        const handle = instagramRaw.trim().replace(/^@/, "");
+        instaLinkEl.href = handle ? "https://instagram.com/" + encodeURIComponent(handle) : "#";
+      }
+
+      // Google Maps route URL properly encoded
+      const mapsLink = document.getElementById("maps-route-link");
+      if (mapsLink) {
+        const query = `${businessName} ${cityText}`.trim();
+        mapsLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function formatPrice(val) {
+        if (typeof val === "number" && !Number.isNaN(val)) {
+          return val.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+        }
+        const s = String(val || "").trim();
+        if (!s) return "Sob consulta";
+        if (/^[\d.,]+$/.test(s)) {
+          const n = parseFloat(s.replace(/\.(?=\d{3}(?:\D|$))/g, "").replace(",", "."));
+          if (!Number.isNaN(n)) {
+            return n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+          }
+        }
+        return s;
+      }
+
+      function matchesCategory(item, filter) {
+        if (filter === "all") return true;
+        const text = `${item.name || ""} ${item.desc || ""}`
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+
+        if (filter === "alisamento") {
+          return /(mega hair|progressiva|alisamento|quimica|selagem|botox)/.test(text);
+        }
+        if (filter === "cortes") {
+          return /(corte|escova|tratamento|hidratacao|nutricao|reconstrucao|terapia)/.test(text);
+        }
+        return true;
+      }
+
+      const list = Array.isArray(SERVICES) ? SERVICES : [];
+      const grid = document.getElementById("services-grid");
+      const modalSelect = document.getElementById("modal-service");
+      let activeFilter = "all";
+
+      if (modalSelect) {
+        modalSelect.innerHTML = "";
+        list.forEach((item, idx) => {
+          const opt = document.createElement("option");
+          opt.value = item.name || `Serviço ${idx + 1}`;
+          opt.textContent = `${item.name || "Serviço"} — ${formatPrice(item.price)}`;
+          modalSelect.appendChild(opt);
+        });
+      }
+
+      function renderServices() {
+        if (!grid) return;
+        const filtered = list
+          .map((item, originalIndex) => ({ item, originalIndex }))
+          .filter(({ item }) => matchesCategory(item, activeFilter));
+
+        if (filtered.length === 0) {
+          grid.innerHTML = `
+            <div class="service-card" style="grid-column: 1 / -1; text-align: center; align-items: center;">
+              <p class="service-desc">Nenhum serviço encontrado nesta categoria.</p>
+              <button type="button" class="btn btn-outline btn-sm" id="reset-filter-btn">Ver todos os serviços</button>
+            </div>
+          `;
+          document.getElementById("reset-filter-btn")?.addEventListener("click", () => {
+            setFilter("all");
+          });
+          return;
+        }
+
+        grid.innerHTML = filtered.map(({ item, originalIndex }) => {
+          const name = escapeHtml(item.name || "Serviço");
+          const price = escapeHtml(formatPrice(item.price));
+          const duration = escapeHtml(item.duration || "");
+          const desc = escapeHtml(item.desc || "");
+          return `
+            <article class="service-card">
+              <div>
+                <div class="service-top">
+                  <div>
+                    <h3 class="service-name">${name}</h3>
+                    ${duration ? `<span class="duration-pill">⏱ ${duration}</span>` : ""}
+                  </div>
+                  <span class="service-price">${price}</span>
+                </div>
+                ${desc ? `<p class="service-desc" style="margin-top: 12px;">${desc}</p>` : ""}
+              </div>
+              <div class="service-foot">
+                <span style="font-size: 0.78rem; color: var(--muted);">Atendimento personalizado</span>
+                <button type="button" class="btn btn-luxury btn-sm book-service-btn" data-index="${originalIndex}">
+                  Agendar este serviço
+                </button>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      function setFilter(nextFilter) {
+        activeFilter = nextFilter;
+        document.querySelectorAll(".filter-tab").forEach((tab) => {
+          const isActive = tab.getAttribute("data-filter") === nextFilter;
+          tab.classList.toggle("active", isActive);
+          tab.setAttribute("aria-selected", String(isActive));
+        });
+        renderServices();
+      }
+
+      document.querySelectorAll(".filter-tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          setFilter(tab.getAttribute("data-filter") || "all");
+        });
+      });
+
+      // Modal controls
+      const modal = document.getElementById("booking-modal");
+
+      function openModal(serviceIndex) {
+        if (typeof serviceIndex === "number" && modalSelect && modalSelect.options[serviceIndex]) {
+          modalSelect.selectedIndex = serviceIndex;
+        }
+        modal?.classList.add("open");
+      }
+
+      function closeModal() {
+        modal?.classList.remove("open");
+      }
+
+      ["header-book-btn", "hero-book-btn", "location-book-btn", "mobile-wa-btn"].forEach((id) => {
+        document.getElementById(id)?.addEventListener("click", () => openModal());
+      });
+      document.getElementById("modal-close-btn")?.addEventListener("click", closeModal);
+      modal?.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      grid?.addEventListener("click", (e) => {
+        const btn = e.target.closest(".book-service-btn");
+        if (!btn) return;
+        openModal(Number(btn.getAttribute("data-index")));
+      });
+
+      // Chip selectors in modal
+      document.querySelectorAll(".chip-row").forEach((row) => {
+        const targetId = row.getAttribute("data-chip-target");
+        const input = targetId ? document.getElementById(targetId) : null;
+        row.querySelectorAll(".chip").forEach((chip) => {
+          chip.addEventListener("click", () => {
+            row.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+            chip.classList.add("active");
+            if (input) input.value = chip.getAttribute("data-value") || "";
+          });
+        });
+      });
+
+      // Booking submit -> WhatsApp
+      document.getElementById("booking-form")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const service = modalSelect?.value || "Atendimento";
+        const day = document.getElementById("modal-day")?.value.trim() || "A combinar";
+        const timeWindow = document.getElementById("modal-window")?.value.trim() || "A combinar";
+        const clientName = document.getElementById("modal-client-name")?.value.trim() || "Cliente";
+
+        const msg = [
+          `Olá, ${businessName}! Gostaria de solicitar um agendamento:`,
+          ``,
+          `• *Serviço:* ${service}`,
+          `• *Dia:* ${day}`,
+          `• *Horário:* ${timeWindow}`,
+          `• *Nome:* ${clientName}`
+        ].join("\n");
+
+        const url = `https://wa.me/${whatsappRaw}?text=${encodeURIComponent(msg)}`;
+        window.open(url, "_blank", "noopener");
+      });
+
+      // Scroll-reveal with 800ms safe fallback and reduced-motion check
+      const revealEls = document.querySelectorAll(".reveal");
+      const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function showAllReveals() {
+        revealEls.forEach((el) => el.classList.add("is-visible"));
+      }
+
+      if (reduceMotion || !("IntersectionObserver" in window)) {
+        showAllReveals();
+      } else {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach((el) => observer.observe(el));
+        setTimeout(showAllReveals, 800);
+      }
+
+      renderServices();
+    })();
+  </script>
+</body>
+</html>
